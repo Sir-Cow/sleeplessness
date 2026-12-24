@@ -12,7 +12,7 @@ public class ModItems {
     public static final LinkedHashMap<ResourceKey<Item>, Supplier<Item>> ITEMS = new LinkedHashMap<>();
 
     public static final Supplier<Item> DREAMCATCHER = registerItem(ModItemIds.DREAMCATCHER, () -> new Item.Properties()
-            .durability(0)
+            .durability(1)
             .stacksTo(1)
     );
     public static final Supplier<Item> HOLLOW_TWINE = registerItem(ModItemIds.HOLLOW_TWINE, Item.Properties::new);
