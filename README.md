@@ -2,6 +2,12 @@
 
 **This mod adds an additional step to the sleeping process to prevent players from skipping the first few nights while also providing a powerful boon for sleeping.**
 
+## 🖥️ Download
+
+| Modrinth | CurseForge |
+|:---:|:---:|
+| <div align="center">[![Modrinth Downloads](https://img.shields.io/modrinth/dt/iFcpR7Js?logo=modrinth)](https://modrinth.com/project/iFcpR7Js)</div> | <div align="center">[![CurseForge Downloads](https://cf.way2muchnoise.eu/full_1750385.svg)](https://www.curseforge.com/minecraft/mc-mods/sleeplessness)</div> |
+
 ### 🛏️ Sleep Changes
 
 Players can no longer sleep in a bed naturally. Beds will still set the player's spawn when interacted with.
